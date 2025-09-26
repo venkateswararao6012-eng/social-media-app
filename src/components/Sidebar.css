@@ -1,0 +1,17 @@
+.sidebar {
+  width: 20%;
+  background: #f5f8fa;
+  padding: 15px;
+  border-radius: 10px;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar li {
+  padding: 6px 0;
+  cursor: pointer;
+}
+.sidebar li:hover {
+  color: #1da1f2;
+}

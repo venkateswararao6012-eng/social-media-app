@@ -1,0 +1,54 @@
+.messages-container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+}
+
+.chat-box {
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  height: 300px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  margin-bottom: 20px;
+}
+
+.message {
+  margin: 10px 0;
+  padding: 8px;
+  border-radius: 8px;
+  max-width: 70%;
+}
+
+.sent {
+  background: #d1e7dd;
+  align-self: flex-end;
+}
+
+.received {
+  background: #f8d7da;
+  align-self: flex-start;
+}
+
+.time {
+  font-size: 0.7em;
+  color: gray;
+  display: block;
+  margin-top: 5px;
+}
+
+.send-form {
+  display: flex;
+  gap: 10px;
+}
+
+.send-form input {
+  flex: 1;
+  padding: 10px;
+}
+
+.send-form button {
+  padding: 10px 15px;
+  cursor: pointer;
+}
